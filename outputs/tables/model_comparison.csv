@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc,test_n,errors
+Logistic Regression,0.9875,1.0,0.9808,0.9903,1.0,80,1
+"Logistic Regression (leak-free, train-only fit)",0.9875,1.0,0.98,0.9899,1.0,80,1
+"Logistic Regression (leak-free, no id)",0.9875,1.0,0.98,0.9899,1.0,80,1

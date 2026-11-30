@@ -1,0 +1,17 @@
+column,value,ckd,notckd
+htn,no,103,148
+htn,yes,147,0
+dm,	no,3,0
+dm,	yes,2,0
+dm, yes,1,0
+dm,no,110,148
+dm,yes,134,0
+cad,	no,2,0
+cad,no,214,148
+cad,yes,34,0
+appet,good,168,149
+appet,poor,82,0
+pe,no,174,149
+pe,yes,76,0
+ane,no,190,149
+ane,yes,60,0

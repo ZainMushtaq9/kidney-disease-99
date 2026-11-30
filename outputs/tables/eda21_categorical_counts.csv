@@ -1,0 +1,9 @@
+column,value,ckd,notckd
+rbc,abnormal,47,0
+rbc,normal,60,141
+pc,abnormal,76,0
+pc,normal,118,141
+pcc,notpresent,208,146
+pcc,present,42,0
+ba,notpresent,228,146
+ba,present,22,0
